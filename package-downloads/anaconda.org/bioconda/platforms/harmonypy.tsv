@@ -1,6 +1,6 @@
 subdir	total
-noarch	50052
-linux-64	12343
-linux-aarch64	6757
-osx-64	7104
-osx-arm64	7076
+noarch	50067
+linux-64	12360
+linux-aarch64	6775
+osx-64	7122
+osx-arm64	7093
