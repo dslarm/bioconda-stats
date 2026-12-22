@@ -1,2 +1,4 @@
 subdir	total
-noarch	6839
+noarch	6861
+linux-64	240
+osx-64	207
